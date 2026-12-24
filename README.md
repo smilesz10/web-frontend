@@ -1,4 +1,4 @@
-# My Frontend portfolio
+# My Frontend portfolio website
 A personal website built while learning core frontend fundamentals
 
 ## built with
