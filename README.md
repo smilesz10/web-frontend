@@ -15,5 +15,7 @@ A personal website built while learning core frontend fundamentals
 - css layout and responsive design
 - git and github workflow
 
+**Live Site:** https://smilesz10.github.io/web-frontend/
+
 ## Author
 Noah
