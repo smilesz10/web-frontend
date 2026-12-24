@@ -1,4 +1,4 @@
-# My Frontend portfolio
+# Noah Frontend portfolio
 A personal website built while learning core frontend fundamentals
 
 ## built with
